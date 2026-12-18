@@ -1,0 +1,7 @@
+*.save
+*.save.bak
+*.sav
+*.tmp
+bin/
+obj/
+.vs/
